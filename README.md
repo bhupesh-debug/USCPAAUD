@@ -21,6 +21,7 @@
 | [AUD-Area-III-Evidence.md](./AUD-Area-III-Evidence.md) | Performing Further Procedures & Obtaining Evidence | 30–40% |
 | [AUD-Area-IV-Reporting.md](./AUD-Area-IV-Reporting.md) | Forming Conclusions & Reporting | 10–20% |
 | [AUD-Mnemonics-Master-List.md](./AUD-Mnemonics-Master-List.md) | Master Mnemonic Reference | All Areas |
+| [AUD-Complete-Mastery-Blueprint.md](./AUD-Complete-Mastery-Blueprint.md) | 🎯 Complete Mastery Blueprint - Elite Learning Roadmap, 30-Day Plan, Stories & Quiz | All Areas |
 | [AUD-Task-Based-Simulations.md](./AUD-Task-Based-Simulations.md) | 🔥 TBS Mastery Guide - Top 10 Most Tested Simulations | 50% of Score |
 | [AUD-Technology-in-Auditing.md](./AUD-Technology-in-Auditing.md) | Technology & Modern Audit Topics | Emerging |
 | [resources/resources-index.md](./resources/resources-index.md) | Reference PDFs & External Resources | — |
